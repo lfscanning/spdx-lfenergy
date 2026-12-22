@@ -1,7 +1,7 @@
 {
     "SPDXID": "SPDXRef-DOCUMENT",
     "creationInfo": {
-        "created": "2026-11-04T19:13:56Z",
+        "created": "2026-12-22T19:33:49Z",
         "creators": [
             "Tool: protobom-v0.0.0-20251208165814-8d4ed90bb0f9+dirty",
             "Tool: trivy-dev",
@@ -16,100 +16,180 @@
     "hasExtractedLicensingInfos": [
         {
             "extractedText": "BSD License",
-            "licenseId": "LicenseRef-fixed-0x5def455530eebfa0"
+            "licenseId": "LicenseRef-fixed-0x31455e854ee436f9"
         },
         {
             "extractedText": "The MIT License (MIT)\n        \n        Copyright (c) 2014-2022 Neil Freeman\n        \n        Permission is hereby granted, free of charge, to any person obtaining a copy\n        of this software and associated documentation files (the \"Software\"), to deal\n        in the Software without restriction, including without limitation the rights\n        to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\n        copies of the Software, and to permit persons to whom the Software is\n        furnished to do so, subject to the following conditions:\n        \n        The above copyright notice and this permission notice shall be included in\n        all copies or substantial portions of the Software.\n        \n        THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n        IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\n        FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\n        AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\n        LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\n        OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\n        THE SOFTWARE.\n        \n        ",
-            "licenseId": "LicenseRef-fixed-0x2fb3ea612155767"
+            "licenseId": "LicenseRef-fixed-0x196bd55bfc2c0aac"
         },
         {
             "extractedText": "MIT License",
-            "licenseId": "LicenseRef-fixed-0xe0e80baf0978af5"
+            "licenseId": "LicenseRef-fixed-0x116644f96e39b5cf"
         },
         {
             "extractedText": "(MIT AND LicenseRef-scancode-unknown-license-reference) AND Python-2.0 AND (MPL-2.0 AND BSD-3-Clause) AND BSD-3-Clause AND Apache-2.0 AND BSD-3-Clause AND BSL-1.0 AND BSL-1.0 AND BSD-3-Clause AND MIT AND MIT AND MPL-2.0 AND MIT AND fmt-exception AND MPL-2.0 AND MPL-2.0 AND LicenseRef-scancode-other-permissive AND Python-2.0",
-            "licenseId": "LicenseRef-fixed-0x3f864c562ccc989"
+            "licenseId": "LicenseRef-fixed-0x60f1083f69ad3a42"
         },
         {
             "extractedText": "Python Software Foundation License",
-            "licenseId": "LicenseRef-fixed-0x18ba87609c3ec1fa"
+            "licenseId": "LicenseRef-fixed-0x23de4ea2497bda27"
         },
         {
             "extractedText": "BSD",
-            "licenseId": "LicenseRef-fixed-0x69d82cf017f5013b"
+            "licenseId": "LicenseRef-fixed-0x419a05b7227a4a8d"
         },
         {
             "extractedText": "(Apache-2.0 AND BSD-3-Clause) AND LicenseRef-scancode-public-domain AND (GPL-1.0-or-later AND (MIT AND BSD-3-Clause)) AND MIT AND BSD-3-Clause AND BSL-1.0 AND (NCSA AND BSD-3-Clause) AND BSD-3-Clause AND 0BSD AND 0BSD OR (0BSD AND LicenseRef-scancode-public-domain) AND Apache-2.0 AND Apache-2.0 AND (Apache-2.0 AND BSD-3-Clause) AND Apache-2.0 AND (CC-BY-SA-4.0 AND CC0-1.0 AND Apache-2.0) AND Apache-2.0 AND BSD-3-Clause AND Apache-2.0 AND BSD-3-Clause AND GPL-1.0-or-later AND MIT AND Apache-2.0 AND LicenseRef-scancode-unknown-license-reference AND Apache-2.0 AND MIT AND BSD-2-Clause AND BSD-2-Clause AND 0BSD AND BSD-3-Clause AND BSD-3-Clause AND BSD-3-Clause-Attribution AND BSD-3-Clause-Open-MPI AND (GPL-3.0-only WITH GCC-exception-3.1 AND GPL-3.0-or-later AND GPL-3.0-or-later WITH GCC-exception-3.1) AND (GCC-exception-3.1 AND GPL-3.0-only) AND BSD-3-Clause AND BSD-3-Clause-Attribution AND BSD-3-Clause-Open-MPI AND (GPL-3.0-only WITH GCC-exception-3.1 AND GPL-3.0-or-later AND GPL-3.0-or-later WITH GCC-exception-3.1) AND GCC-exception-3.1 AND (GPL-3.0-only AND LGPL-2.1-or-later) AND LGPL-2.0-or-later AND (LGPL-2.1-or-later AND LGPL-2.1-only) AND BSD-3-Clause AND LicenseRef-scancode-unknown-license-reference AND BSD-3-Clause AND MIT AND BSD-3-Clause AND MIT AND Zlib AND Apache-2.0 AND BSD-3-Clause-Open-MPI AND CC-BY-4.0 AND CC-BY-SA-3.0 AND CC0-1.0 AND FSFAP AND GPL-1.0-or-later AND GPL-1.0-or-later AND MIT AND BSD-3-Clause AND BSL-1.0 AND GPL-2.0-only WITH eCos-exception-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND Apache-2.0 AND GPL-2.0-only AND LicenseRef-scancode-dco-1.1 AND LicenseRef-scancode-generic-cla AND LicenseRef-scancode-proprietary-license AND LicenseRef-scancode-public-domain AND LicenseRef-scancode-unknown-license-reference AND LicenseRef-scancode-warranty-disclaimer AND LicenseRef-scancode-zsh AND MIT AND MIT AND (Zlib AND MIT) AND MIT AND 0BSD AND MIT AND Apache-2.0 AND SunPro AND Vim AND Zlib",
-            "licenseId": "LicenseRef-fixed-0x20c1bfe609d1965d"
+            "licenseId": "LicenseRef-fixed-0x3b2010a31d6c1c94"
         },
         {
             "extractedText": "(Apache-2.0 AND BSD-3-Clause) AND LicenseRef-scancode-public-domain AND (GPL-1.0-or-later AND (MIT AND BSD-3-Clause)) AND MIT AND BSD-3-Clause AND BSL-1.0 AND (NCSA AND BSD-3-Clause) AND BSD-3-Clause AND 0BSD AND 0BSD OR (0BSD AND LicenseRef-scancode-public-domain) AND Apache-2.0 AND Apache-2.0 AND (Apache-2.0 AND BSD-3-Clause) AND Apache-2.0 AND (CC-BY-SA-4.0 AND CC0-1.0 AND Apache-2.0) AND Apache-2.0 AND BSD-3-Clause AND Apache-2.0 AND BSD-3-Clause AND GPL-1.0-or-later AND MIT AND Apache-2.0 AND LicenseRef-scancode-unknown AND Apache-2.0 AND LicenseRef-scancode-unknown-license-reference AND Apache-2.0 AND MIT AND BSD-2-Clause AND BSD-2-Clause AND 0BSD AND BSD-3-Clause AND BSD-3-Clause AND BSD-3-Clause-Open-MPI AND (GPL-3.0-or-later AND GCC-exception-3.1 AND GPL-3.0-or-later WITH GCC-exception-3.1) AND (GCC-exception-3.1 AND GPL-3.0-or-later WITH GCC-exception-3.1 AND GPL-3.0-only) AND GPL-3.0-only AND BSD-3-Clause AND BSD-3-Clause-Open-MPI AND (GPL-3.0-or-later AND GCC-exception-3.1 AND GPL-3.0-or-later WITH GCC-exception-3.1) AND (GCC-exception-3.1 AND GPL-3.0-or-later WITH GCC-exception-3.1 AND GPL-3.0-only) AND LGPL-2.1-or-later AND LGPL-2.0-or-later AND (LGPL-2.1-or-later AND LGPL-2.1-only) AND BSD-3-Clause AND LicenseRef-scancode-unknown-license-reference AND BSD-3-Clause AND MIT AND BSD-3-Clause AND MIT AND Zlib AND Apache-2.0 AND BSD-3-Clause-Open-MPI AND CC-BY-4.0 AND CC-BY-SA-3.0 AND CC0-1.0 AND FSFAP AND GPL-1.0-or-later AND GPL-1.0-or-later AND MIT AND BSD-3-Clause AND BSL-1.0 AND GPL-2.0-only WITH eCos-exception-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND Apache-2.0 AND GPL-2.0-only AND LicenseRef-scancode-dco-1.1 AND LicenseRef-scancode-generic-cla AND LicenseRef-scancode-proprietary-license AND LicenseRef-scancode-public-domain AND LicenseRef-scancode-unknown-license-reference AND LicenseRef-scancode-warranty-disclaimer AND LicenseRef-scancode-zsh AND MIT AND MIT AND (Zlib AND MIT) AND MIT AND 0BSD AND MIT AND Apache-2.0 AND SunPro AND Vim AND Zlib",
-            "licenseId": "LicenseRef-fixed-0xbe365cb4296ef4e"
+            "licenseId": "LicenseRef-fixed-0xb69ebf5a1bd3e11"
         },
         {
             "extractedText": "((Apache-2.0 OR LGPL-3.0-only) AND BSD-3-Clause) AND CC0-1.0 AND (Apache-2.0 AND BSD-3-Clause) AND (BSD-3-Clause AND CC0-1.0) AND (GPL-1.0-or-later AND (MIT AND BSD-3-Clause)) AND MIT AND BSD-3-Clause AND BSL-1.0 AND (LicenseRef-scancode-unknown-license-reference AND Apache-2.0 AND BSD-3-Clause) AND LicenseRef-scancode-public-domain AND (NCSA AND BSD-3-Clause) AND BSD-3-Clause AND (NCSA OR MIT) AND BSD-3-Clause AND 0BSD AND Apache-2.0 AND Apache-2.0 AND (CC-BY-SA-4.0 AND CC0-1.0 AND Apache-2.0) AND Apache-2.0 AND BSD-3-Clause AND Apache-2.0 AND BSD-3-Clause AND GPL-1.0-or-later AND MIT AND Apache-2.0 AND GPL-3.0-only AND Apache-2.0 AND LicenseRef-scancode-unknown AND Apache-2.0 AND LicenseRef-scancode-unknown-license-reference AND Apache-2.0 AND LicenseRef-scancode-unknown-license-reference AND BSD-3-Clause AND Apache-2.0 AND MIT AND Apache-2.0 OR GPL-2.0-or-later AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause AND (BSD-3-Clause AND BSD-3-Clause-Attribution AND GPL-3.0-only WITH GCC-exception-3.1 AND LGPL-2.1-or-later AND 0BSD AND CC0-1.0 AND LicenseRef-scancode-unknown-license-reference AND Apache-2.0) AND (BSD-3-Clause AND Apache-2.0) AND BSD-3-Clause AND 0BSD AND CC0-1.0 AND BSD-3-Clause AND 0BSD AND CC0-1.0 AND LicenseRef-scancode-unknown-license-reference AND BSD-3-Clause AND LicenseRef-scancode-unknown-license-reference AND BSD-3-Clause AND MIT AND BSD-3-Clause-Open-MPI AND CC-BY-4.0 AND CC-BY-SA-3.0 AND CC0-1.0 AND FSFAP AND GPL-1.0-or-later AND GPL-1.0-or-later AND MIT AND BSD-3-Clause AND BSL-1.0 AND GPL-2.0-or-later AND Apache-2.0 AND GPL-2.0-only AND LicenseRef-scancode-dco-1.1 AND LicenseRef-scancode-generic-cla AND LicenseRef-scancode-proprietary-license AND LicenseRef-scancode-public-domain AND LicenseRef-scancode-public-domain AND CC0-1.0 AND LicenseRef-scancode-unknown-license-reference AND LicenseRef-scancode-unknown-license-reference AND Apache-2.0 AND BSD-3-Clause AND LicenseRef-scancode-warranty-disclaimer AND LicenseRef-scancode-zsh AND MIT AND MIT AND (Zlib AND MIT) AND MIT AND (Zlib AND MIT) AND LicenseRef-scancode-generic-exception AND MIT AND 0BSD AND MIT AND Apache-2.0 AND SunPro AND Vim AND Zlib AND Zlib AND BSD-3-Clause",
-            "licenseId": "LicenseRef-fixed-0x234969ff8873403c"
+            "licenseId": "LicenseRef-fixed-0x7195564887433cf8"
         },
         {
             "extractedText": "((Apache-2.0 OR LGPL-3.0-only) AND BSD-3-Clause) AND CC0-1.0 AND (Apache-2.0 AND BSD-3-Clause) AND (BSD-3-Clause AND CC0-1.0) AND (GPL-1.0-or-later AND (MIT AND BSD-3-Clause)) AND MIT AND BSD-3-Clause AND BSL-1.0 AND (LicenseRef-scancode-unknown-license-reference AND Apache-2.0 AND BSD-3-Clause) AND LicenseRef-scancode-public-domain AND (NCSA AND BSD-3-Clause) AND BSD-3-Clause AND (NCSA OR MIT) AND BSD-3-Clause AND 0BSD AND Apache-2.0 AND Apache-2.0 AND (0BSD OR CC0-1.0 OR WTFPL OR Apache-2.0 OR LGPL-2.0-or-later) AND Apache-2.0 AND (CC-BY-SA-4.0 AND CC0-1.0 AND Apache-2.0) AND Apache-2.0 AND BSD-3-Clause AND Apache-2.0 AND BSD-3-Clause AND BSL-1.0 AND GPL-1.0-or-later AND MIT AND Apache-2.0 AND GPL-3.0-only AND Apache-2.0 AND LicenseRef-scancode-unknown AND Apache-2.0 AND LicenseRef-scancode-unknown-license-reference AND Apache-2.0 AND LicenseRef-scancode-unknown-license-reference AND BSD-3-Clause AND Apache-2.0 AND MIT AND Apache-2.0 OR GPL-2.0-or-later AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause AND (BSD-3-Clause AND BSD-3-Clause-Attribution AND GPL-3.0-only WITH GCC-exception-3.1 AND LGPL-2.1-or-later AND 0BSD AND CC0-1.0 AND LicenseRef-scancode-unknown-license-reference AND Apache-2.0) AND (BSD-3-Clause AND Apache-2.0) AND BSD-3-Clause AND 0BSD AND CC0-1.0 AND BSD-3-Clause AND 0BSD AND CC0-1.0 AND LicenseRef-scancode-unknown-license-reference AND BSD-3-Clause AND LicenseRef-scancode-unknown-license-reference AND BSD-3-Clause AND MIT AND BSD-3-Clause-Open-MPI AND CC-BY-4.0 AND CC-BY-SA-3.0 AND CC0-1.0 AND FSFAP AND GPL-1.0-or-later AND MIT AND GPL-1.0-or-later AND MIT AND BSD-3-Clause AND BSL-1.0 AND GPL-2.0-or-later AND Apache-2.0 AND GPL-2.0-only AND GPL-2.0-or-later WITH Linux-syscall-note AND GPL-2.0-or-later AND LGPL-2.1-or-later AND LicenseRef-scancode-dco-1.1 AND LicenseRef-scancode-generic-cla AND LicenseRef-scancode-proprietary-license AND LicenseRef-scancode-public-domain AND LicenseRef-scancode-public-domain AND CC0-1.0 AND LicenseRef-scancode-unknown-license-reference AND LicenseRef-scancode-unknown-license-reference AND Apache-2.0 AND BSD-3-Clause AND LicenseRef-scancode-unknown-spdx AND LicenseRef-scancode-warranty-disclaimer AND LicenseRef-scancode-zsh AND MIT AND MIT AND (Zlib AND MIT) AND MIT AND (Zlib AND MIT) AND LicenseRef-scancode-generic-exception AND MIT AND 0BSD AND MIT AND Apache-2.0 AND SunPro AND Vim AND Zlib AND Zlib AND BSD-3-Clause",
-            "licenseId": "LicenseRef-fixed-0x6ede393e7d921920"
+            "licenseId": "LicenseRef-fixed-0x149f0ca01682da86"
         },
         {
             "extractedText": "LGPL",
-            "licenseId": "LicenseRef-fixed-0x1dddf23c9f670267"
+            "licenseId": "LicenseRef-fixed-0x366b7abcfdda781f"
         },
         {
             "extractedText": "(Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause) AND (Apache-2.0 AND BSD-2-Clause) AND (Apache-2.0 AND (MIT OR Apache-2.0) AND BSD-3-Clause AND MPL-2.0) AND (Classpath-exception-2.0 AND GCC-exception-3.1 AND (MIT OR Apache-2.0)) AND (CC0-1.0 AND Apache-2.0 AND BSD-2-Clause) AND (Apache-2.0 AND BSD-2-Clause) AND (LicenseRef-scancode-unknown-license-reference AND Apache-2.0 AND BSD-3-Clause) AND (Apache-2.0 OR GPL-2.0-or-later) AND BSD-2-Clause AND (BSD-3-Clause OR Apache-2.0) AND (BSD-2-Clause OR Apache-2.0) AND Apache-2.0 AND Apache-2.0 AND (BSD-3-Clause OR Apache-2.0) AND Apache-2.0 AND BSD-2-Clause AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSD-2-Clause AND BSD-3-Clause OR Apache-2.0 AND LicenseRef-scancode-unknown AND (Classpath-exception-2.0 AND GCC-exception-3.1 AND (MIT OR Apache-2.0)) AND MIT AND (Apache-2.0 AND BSD-2-Clause)",
-            "licenseId": "LicenseRef-fixed-0x607f92e0cec3878b"
+            "licenseId": "LicenseRef-fixed-0x2313bbf8ca79dc39"
         },
         {
             "extractedText": "(BSD-3-Clause AND LicenseRef-scancode-unknown-license-reference) AND (Python-2.0 AND BSD-3-Clause) AND BSD-3-Clause AND (BSD-3-Clause OR Apache-2.0) AND MIT AND Apache-2.0 AND Apache-2.0 AND (BSD-3-Clause AND Apache-2.0) AND Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause AND (BSD-3-Clause AND LicenseRef-scancode-other-permissive) AND BSD-3-Clause AND LicenseRef-scancode-unknown-license-reference AND BSD-3-Clause AND TCL AND LicenseRef-scancode-public-domain AND LicenseRef-scancode-unknown-license-reference AND MIT AND MIT AND (LicenseRef-scancode-other-permissive AND BSD-2-Clause) AND (BSD-3-Clause AND (LicenseRef-scancode-public-domain OR LicenseRef-scancode-other-permissive) AND MIT) AND LicenseRef-scancode-musl-exception AND MPL-2.0 AND Python-2.0 AND Python-2.0 AND (Python-2.0 AND BSD-3-Clause) AND (Python-2.0 AND BSD-3-Clause AND 0BSD)",
-            "licenseId": "LicenseRef-fixed-0x4ba467e4f5bc22b6"
+            "licenseId": "LicenseRef-fixed-0x46ca641eb1468d75"
         },
         {
             "extractedText": "(BSD-3-Clause OR Apache-2.0) AND BSD-3-Clause AND Apache-2.0 AND (BSD-3-Clause AND Apache-2.0) AND Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause AND (BSD-3-Clause AND LicenseRef-scancode-other-permissive) AND BSD-3-Clause AND (Python-2.0 AND BSD-3-Clause) AND BSD-3-Clause AND TCL AND LicenseRef-scancode-public-domain AND MIT AND MIT AND (LicenseRef-scancode-other-permissive AND BSD-2-Clause) AND (BSD-3-Clause AND (LicenseRef-scancode-public-domain OR LicenseRef-scancode-other-permissive) AND MIT) AND LicenseRef-scancode-musl-exception AND MPL-2.0 AND Python-2.0 AND Python-2.0 AND GPL-1.0-or-later AND (Python-2.0 AND BSD-3-Clause) AND (Python-2.0 AND BSD-3-Clause AND 0BSD)",
-            "licenseId": "LicenseRef-fixed-0x7362244d6a640ce8"
+            "licenseId": "LicenseRef-fixed-0x5ccc27a1a8a2bfa0"
         },
         {
             "extractedText": "2-clause BSD",
-            "licenseId": "LicenseRef-fixed-0x8993041af48a5b4"
+            "licenseId": "LicenseRef-fixed-0x2a3b3c39d0c3a912"
         },
         {
             "extractedText": "LGPL with exceptions",
-            "licenseId": "LicenseRef-fixed-0x2452b30811f90d43"
+            "licenseId": "LicenseRef-fixed-0x279261cd1d1dbcfc"
         },
         {
             "extractedText": "(BSD-2-Clause AND LicenseRef-scancode-unknown-license-reference) AND LicenseRef-scancode-unknown-license-reference AND (GPL-2.0-or-later AND LGPL-2.0-or-later) AND GPL-1.0-or-later AND (GPL-2.0-or-later WITH Autoconf-exception-generic AND GPL-1.0-or-later) AND (LicenseRef-scancode-generic-exception AND LicenseRef-scancode-warranty-disclaimer) AND (LGPL-2.1-only WITH Qt-LGPL-exception-1.1 OR GPL-3.0-only OR LicenseRef-scancode-commercial-license) AND LicenseRef-scancode-generic-exception AND (LGPL-3.0-only OR MPL-2.0) AND (MPL-1.0 OR GPL-2.0-or-later OR LGPL-2.0-or-later) AND AFL-3.0 AND Apache-2.0 AND Apache-2.0 AND BSD-2-Clause AND Apache-2.0 AND LLVM-exception AND Apache-2.0 AND LicenseRef-scancode-bsl-1.0 AND BSD-2-Clause AND BSD-2-Clause AND (LicenseRef-scancode-proprietary-license AND LicenseRef-scancode-unknown-license-reference) AND BSD-3-Clause AND BSL-1.0 AND CPL-1.0 AND GPL-1.0-or-later AND GPL-2.0+ AND GPL-2.0-or-later AND GPL-2.0-or-later AND GPL-2.0-or-later AND ((GPL-2.0-or-later OR BSD-3-Clause) AND GPL-2.0-or-later) AND (GPL-1.0-or-later AND GPL-2.0-or-later) AND GPL-2.0-or-later AND GPL-2.0-only AND GPL-1.0-or-later AND BSD-2-Clause AND GPL-2.0-or-later WITH Autoconf-exception-generic AND LicenseRef-scancode-warranty-disclaimer AND GPL-2.0-or-later WITH Bison-exception-1.24 AND GPL-2.0-or-later WITH harbour-exception AND GPL-3.0-only AND GPL-3.0-or-later AND LGPL-2.0-or-later AND LGPL-2.0-or-later WITH OCaml-LGPL-linking-exception AND LGPL-2.1-only AND LGPL-2.1-only WITH Qt-LGPL-exception-1.1 OR GPL-3.0-only OR LicenseRef-scancode-commercial-license AND LGPL-2.1-or-later AND LGPL-3.0-only AND LicenseRef-scancode-iso-8879 AND LicenseRef-scancode-other-permissive AND LicenseRef-scancode-pipedream-sal-1.0 AND BSL-1.0 AND LicenseRef-scancode-proprietary-license AND LicenseRef-scancode-public-domain AND LicenseRef-scancode-public-domain-disclaimer AND LicenseRef-scancode-unknown-license-reference AND LicenseRef-scancode-unknown-spdx AND LicenseRef-scancode-warranty-disclaimer AND MIT AND MIT AND (MIT AND LicenseRef-scancode-proprietary-license) AND MIT AND AGPL-3.0-or-later AND AGPL-3.0-only AND MIT AND BSD-2-Clause AND MIT-Modern-Variant AND MPL-1.1 OR GPL-2.0-or-later OR LGPL-2.1-or-later AND MPL-2.0 AND PostgreSQL",
-            "licenseId": "LicenseRef-fixed-0xed5cbfdd564aa91"
+            "licenseId": "LicenseRef-fixed-0x40769574f3f0e4ed"
         },
         {
             "extractedText": "PSF",
-            "licenseId": "LicenseRef-fixed-0x69c0a75e5fa06b51"
+            "licenseId": "LicenseRef-fixed-0x2f99e143f89cba67"
         },
         {
             "extractedText": "(BSD-3-Clause AND GPL-1.0-or-later AND Apache-2.0) AND (BSD-3-Clause AND GPL-1.0-or-later) AND BSD-3-Clause AND (BSD-3-Clause AND LicenseRef-scancode-unknown-license-reference AND LicenseRef-scancode-warranty-disclaimer) AND BSD-3-Clause AND (BSD-3-Clause-Attribution AND BSD-3-Clause) AND BSD-3-Clause-Attribution AND BSD-3-Clause-Open-MPI AND (GPL-3.0-only WITH GCC-exception-3.1 AND GPL-3.0-or-later AND GPL-3.0-or-later WITH GCC-exception-3.1) AND (GCC-exception-3.1 AND GPL-3.0-only) AND (BSD-3-Clause-Attribution AND BSD-3-Clause) AND BSD-3-Clause-Attribution AND BSD-3-Clause-Open-MPI AND (GPL-3.0-only WITH GCC-exception-3.1 AND GPL-3.0-or-later AND GPL-3.0-or-later WITH GCC-exception-3.1) AND GCC-exception-3.1 AND (GPL-3.0-only AND LGPL-2.1-or-later) AND LGPL-2.0-or-later AND (LGPL-2.1-or-later AND LGPL-2.1-only) AND (BSL-1.0 AND LicenseRef-scancode-unknown-license-reference) AND BSL-1.0 AND Apache-2.0 AND Apache-2.0 AND BSL-1.0 AND Apache-2.0 AND MIT AND BSL-1.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-2-Clause AND BSD-3-Clause AND BSD-2-Clause AND BSD-3-Clause AND (MIT AND BSL-1.0 AND BSD-3-Clause) AND (Qhull AND BSD-3-Clause) AND (BSD-3-Clause AND MIT) AND (LicenseRef-scancode-dhb-lbnl-bsd-2007 AND BSD-3-Clause) AND MIT AND BSL-1.0 AND (Apache-2.0 AND Apache-2.0 WITH LLVM-exception) AND BSD-2-Clause AND BSL-1.0 AND LicenseRef-scancode-unknown-license-reference AND MIT AND BSD-3-Clause AND BSD-3-Clause AND (BSD-3-Clause AND BSD-2-Clause AND GPL-1.0-or-later) AND (CC-BY-SA-3.0 AND BSD-3-Clause) AND GPL-1.0-or-later AND BSD-3-Clause AND Apache-2.0 AND bzip2-1.0.6 AND BSD-2-Clause AND MIT AND (GPL-2.0-or-later AND GPL-3.0-only) AND LGPL-2.1-only AND LGPL-2.1-or-later AND GPL-2.0-or-later AND Python-2.0 AND PSF-2.0 AND BSD-3-Clause AND BSD-3-Clause-LBNL AND BSD-3-Clause AND Boehm-GC AND BSD-3-Clause AND GPL-3.0-only AND BSD-3-Clause AND LGPL-2.0-or-later AND BSD-3-Clause AND LicenseRef-scancode-other-permissive AND BSD-3-Clause AND LicenseRef-scancode-unknown-license-reference AND BSD-3-Clause AND LicenseRef-scancode-warranty-disclaimer AND BSD-3-Clause AND Minpack AND BSD-3-Clause-LBNL AND BSL-1.0 AND BSL-1.0 AND LicenseRef-scancode-unknown-license-reference AND CC0-1.0 AND LicenseRef-scancode-public-domain AND GPL-1.0-or-later AND GPL-1.0-or-later AND BSL-1.0 AND LGPL-2.0-or-later AND LicenseRef-scancode-proprietary-license AND LicenseRef-scancode-proprietary-license AND (LGPL-2.1-or-later AND LicenseRef-scancode-proprietary-license) AND BSL-1.0 AND LicenseRef-scancode-public-domain AND LicenseRef-scancode-unknown AND LicenseRef-scancode-unknown-license-reference AND MIT AND MIT AND (EPL-1.0 AND LicenseRef-scancode-free-unknown) AND MIT AND Apache-2.0 AND MIT AND BSD-3-Clause AND MIT AND LicenseRef-scancode-unknown-license-reference AND PSF-2.0 AND Qhull AND Zlib",
-            "licenseId": "LicenseRef-fixed-0x49aa2e31e51ee60f"
+            "licenseId": "LicenseRef-fixed-0x563c94c4804dcfda"
         },
         {
             "extractedText": "(BSD-3-Clause AND LicenseRef-scancode-other-permissive AND GPL-1.0-or-later AND Apache-2.0) AND (BSD-3-Clause AND GPL-1.0-or-later) AND (BSD-3-Clause AND LicenseRef-scancode-warranty-disclaimer) AND BSD-3-Clause AND (BSD-3-Clause AND MIT AND BSD-3-Clause-LBNL) AND (LicenseRef-scancode-dhb-lbnl-bsd-2007 AND Apache-2.0 AND LLVM-exception) AND Apache-2.0 AND Apache-2.0 AND BSL-1.0 AND Apache-2.0 AND BSL-1.0 AND LicenseRef-scancode-warranty-disclaimer AND Apache-2.0 AND MIT AND BSL-1.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-2-Clause AND BSD-3-Clause AND (MIT AND BSL-1.0 AND BSD-3-Clause) AND Qhull AND (BSD-3-Clause AND BSD-3-Clause-LBNL AND Apache-2.0 AND LLVM-exception) AND MIT AND (BSD-3-Clause AND MIT) AND BSL-1.0 AND BSD-2-Clause AND BSL-1.0 AND MIT AND BSD-2-Clause AND LicenseRef-scancode-proprietary-license AND BSD-3-Clause AND BSD-3-Clause AND (BSD-3-Clause AND BSD-2-Clause AND GPL-1.0-or-later) AND (CC-BY-SA-3.0 AND BSD-3-Clause) AND GPL-1.0-or-later AND BSD-3-Clause AND (GPL-3.0-only AND BSD-3-Clause) AND BSD-3-Clause AND BSD-3-Clause-LBNL AND BSD-3-Clause AND BSD-3-Clause-LBNL AND Apache-2.0 AND LLVM-exception AND BSD-3-Clause AND BSD-3-Clause-Open-MPI AND (GPL-3.0-or-later AND GCC-exception-3.1 AND GPL-3.0-or-later WITH GCC-exception-3.1) AND (GCC-exception-3.1 AND GPL-3.0-only) AND BSD-3-Clause AND BSD-3-Clause-Open-MPI AND (GPL-3.0-or-later AND GCC-exception-3.1 AND GPL-3.0-or-later WITH GCC-exception-3.1) AND (GCC-exception-3.1 AND GPL-3.0-only) AND LGPL-2.1-or-later AND LGPL-2.0-or-later AND (LGPL-2.1-or-later AND LGPL-2.1-only) AND BSD-3-Clause AND Boehm-GC AND BSD-3-Clause AND LGPL-2.0-or-later AND BSD-3-Clause AND LicenseRef-scancode-other-permissive AND BSD-3-Clause AND LicenseRef-scancode-unknown-license-reference AND BSD-3-Clause AND LicenseRef-scancode-warranty-disclaimer AND BSD-3-Clause AND MIT AND BSD-3-Clause AND Minpack AND BSL-1.0 AND BSL-1.0 AND BSD-3-Clause AND BSL-1.0 AND LicenseRef-scancode-unknown-license-reference AND GPL-1.0-or-later AND LGPL-2.0-or-later AND LicenseRef-scancode-proprietary-license AND LicenseRef-scancode-public-domain AND LicenseRef-scancode-public-domain AND CC0-1.0 AND LicenseRef-scancode-unknown AND BSD-3-Clause AND MIT AND (LGPL-2.1-or-later AND LGPL-2.0-or-later) AND Apache-2.0 AND (GPL-2.0-or-later AND GPL-1.0-or-later) AND (MIT AND Apache-2.0) AND bzip2-1.0.6 AND ISC AND Python-2.0 AND LicenseRef-scancode-proprietary-license AND BSD-2-Clause AND (CC-PDDC AND BSD-3-Clause AND BSD-2-Clause AND ZPL-2.1) AND (MIT AND PSF-2.0) AND Unlicense AND ((EPL-2.0 OR GPL-2.0-or-later OR LGPL-2.1-or-later) AND GPL-2.0-or-later AND LGPL-3.0-or-later) AND (GPL-2.0-or-later AND LGPL-3.0-or-later) AND (LGPL-3.0-or-later AND LGPL-2.0-or-later) AND MPL-2.0 AND GPL-3.0-only AND (Apache-2.0 AND LLVM-exception) AND (GPL-3.0-only AND GCC-exception-3.1 AND GPL-1.0-or-later) AND LGPL-2.1-only AND 0BSD AND (LGPL-2.1-only AND GPL-1.0-or-later) AND blessing AND LGPL-2.1-or-later AND (MIT AND BSD-3-Clause-Clear) AND Zlib AND (MPL-2.0 AND Apache-2.0) AND (LGPL-3.0-only AND LGPL-2.0-or-later) AND (X11 AND BSD-3-Clause) AND Linux-OpenIB AND (GPL-3.0-only AND GPL-1.0-or-later) AND (0BSD AND CC0-1.0) AND BSL-1.0 AND TCL AND PSF-2.0 AND (BSD-3-Clause AND MPL-2.0) AND LicenseRef-scancode-unknown AND BSD-3-Clause AND MIT AND (LGPL-3.0-or-later AND CC-BY-SA-3.0 AND LGPL-2.0-or-later) AND (LGPL-2.1-or-later AND GPL-1.0-or-later) AND BSD-2-Clause AND Apache-2.0 AND (LGPL-2.1-or-later AND LGPL-2.0-or-later) AND LGPL-2.0-or-later AND (GPL-2.0-or-later AND GPL-1.0-or-later) AND GPL-3.0-only AND bzip2-1.0.6 AND (NCSA AND BSD-3-Clause) AND ISC AND (LGPL-2.1-only AND MPL-1.1) AND (GPL-3.0-only AND GPL-1.0-or-later) AND APSL-2.0 AND (Apache-2.0 AND LLVM-exception) AND (GPL-3.0-only AND GCC-exception-3.1 AND GPL-1.0-or-later) AND Python-2.0 AND LicenseRef-scancode-proprietary-license AND BSD-3-Clause-Attribution AND PSF-2.0 AND (CC-PDDC AND BSD-3-Clause AND BSD-2-Clause AND ZPL-2.1) AND (MIT AND PSF-2.0) AND Unlicense AND OFL-1.1 AND Ubuntu-font-1.0 AND MPL-2.0 AND GPL-2.0-only AND LGPL-2.1-or-later AND ((EPL-2.0 OR GPL-2.0-or-later OR LGPL-2.1-or-later) AND LGPL-2.1-or-later AND LGPL-2.0-or-later) AND ((GPL-2.0-or-later OR LGPL-2.0-or-later) AND LGPL-2.1-or-later) AND (LGPL-3.0-only AND LGPL-2.0-or-later) AND (GPL-3.0-or-later AND GCC-exception-3.1 AND GPL-1.0-or-later) AND (Zlib AND GPL-3.0-only AND GCC-exception-3.1 AND GPL-1.0-or-later) AND (GPL-2.0-or-later AND LGPL-3.0-or-later) AND (LGPL-3.0-or-later AND LGPL-2.0-or-later) AND LGPL-3.0-or-later AND (LGPL-3.0-or-later AND (Apache-2.0 OR LGPL-3.0-only)) AND ((GPL-2.0-or-later OR LGPL-2.0-or-later) AND LGPL-2.0-or-later) AND EPL-1.0 AND ((GPL-2.0-or-later OR LGPL-2.0-or-later) AND LGPL-2.0-or-later AND GPL-2.0-or-later AND GPL-1.0-or-later) AND BSL-1.0 AND GD AND LGPL-2.1-only AND (IJG AND BSD-3-Clause) AND 0BSD AND (LGPL-2.1-only AND GPL-1.0-or-later) AND zlib-acknowledgement AND PostgreSQL AND blessing AND HPND AND (MIT AND BSD-3-Clause-Clear) AND Zlib AND (MPL-2.0 AND Apache-2.0) AND (X11 AND BSD-3-Clause) AND OLDAP-2.8 AND Linux-OpenIB AND (0BSD AND CC0-1.0) AND (LGPL-2.1-or-later AND BSD-3-Clause AND GPL-2.0-or-later AND Apache-2.0) AND (LGPL-2.0-or-later AND GPL-2.0-or-later AND GPL-1.0-or-later) AND NCSA AND TCL AND LicenseRef-scancode-unknown-license-reference AND MIT AND MIT AND Apache-2.0 AND MIT AND BSD-3-Clause AND MIT AND EPL-1.0 AND MIT-0 AND PSF-2.0 AND Qhull AND Zlib",
-            "licenseId": "LicenseRef-fixed-0x4d64276b37f309a6"
+            "licenseId": "LicenseRef-fixed-0x6e410e1335071c0a"
         },
         {
             "extractedText": "(BSD-3-Clause AND LicenseRef-scancode-other-permissive AND GPL-1.0-or-later AND Apache-2.0) AND (BSD-3-Clause AND GPL-1.0-or-later) AND (BSD-3-Clause AND LicenseRef-scancode-warranty-disclaimer) AND BSD-3-Clause AND (BSD-3-Clause AND MIT AND BSD-3-Clause-LBNL) AND (LicenseRef-scancode-dhb-lbnl-bsd-2007 AND Apache-2.0 AND LLVM-exception) AND (BSD-3-Clause OR GPL-2.0-or-later) AND (BSD-3-Clause AND GPL-2.0-or-later) AND (BSD-3-Clause OR GPL-2.0-or-later) AND (BSD-3-Clause AND GPL-2.0-or-later) AND BSD-3-Clause AND (BSD-3-Clause OR GPL-2.0-or-later) AND BSD-3-Clause AND (BSD-3-Clause OR GPL-2.0-or-later) AND BSD-3-Clause AND GPL-2.0-only AND (BSD-3-Clause OR GPL-2.0-or-later) AND BSD-3-Clause AND GPL-2.0-or-later AND Apache-2.0 AND Apache-2.0 AND BSL-1.0 AND Apache-2.0 AND BSL-1.0 AND LicenseRef-scancode-warranty-disclaimer AND Apache-2.0 AND MIT AND BSL-1.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-2-Clause AND BSD-3-Clause AND (MIT AND BSL-1.0 AND BSD-3-Clause) AND Qhull AND (BSD-3-Clause AND BSD-3-Clause-LBNL AND Apache-2.0 AND LLVM-exception) AND MIT AND (BSD-3-Clause AND MIT) AND BSL-1.0 AND BSD-2-Clause AND BSL-1.0 AND MIT AND BSD-2-Clause AND LicenseRef-scancode-proprietary-license AND BSD-3-Clause AND BSD-3-Clause AND (BSD-3-Clause AND BSD-2-Clause AND GPL-1.0-or-later) AND (CC-BY-SA-3.0 AND BSD-3-Clause) AND GPL-1.0-or-later AND BSD-3-Clause AND (BSD-3-Clause OR GPL-2.0-only) AND GPL-2.0-or-later AND BSD-3-Clause AND (GPL-3.0-only AND BSD-3-Clause) AND BSD-3-Clause AND BSD-3-Clause-LBNL AND BSD-3-Clause AND BSD-3-Clause-LBNL AND Apache-2.0 AND LLVM-exception AND BSD-3-Clause AND Boehm-GC AND BSD-3-Clause AND LGPL-2.0-or-later AND BSD-3-Clause AND LicenseRef-scancode-other-permissive AND BSD-3-Clause AND LicenseRef-scancode-unknown-license-reference AND BSD-3-Clause AND LicenseRef-scancode-warranty-disclaimer AND BSD-3-Clause AND MIT AND BSD-3-Clause OR Apache-2.0 AND BSL-1.0 AND BSL-1.0 AND BSD-3-Clause AND BSL-1.0 AND LicenseRef-scancode-unknown-license-reference AND GPL-1.0-or-later AND LGPL-2.0-or-later AND LicenseRef-scancode-proprietary-license AND LicenseRef-scancode-public-domain AND LicenseRef-scancode-public-domain AND CC0-1.0 AND LicenseRef-scancode-unknown AND BSD-3-Clause AND (LGPL-2.1-or-later AND GPL-1.0-or-later) AND MIT AND ((EPL-2.0 OR GPL-2.0-or-later OR LGPL-2.1-or-later) AND LGPL-2.1-or-later AND LGPL-2.0-or-later) AND (LGPL-2.1-or-later AND LGPL-2.0-or-later) AND LGPL-2.0-or-later AND (GPL-2.0-or-later AND GPL-1.0-or-later) AND (BSD-3-Clause AND EPL-2.0) AND (GPL-3.0-only AND GPL-1.0-or-later) AND bzip2-1.0.6 AND (LGPL-2.1-only AND MPL-1.1) AND GPL-3.0-only AND (GPL-3.0-only AND GCC-exception-3.1) AND (GPL-3.0-only AND GCC-exception-3.1 AND GPL-1.0-or-later) AND Apache-2.0 AND LicenseRef-scancode-proprietary-license AND BSD-3-Clause-Attribution AND (AFL-2.1 AND GPL-2.0-or-later) AND GPL-2.0-only AND LGPL-2.1-or-later AND (GPL-2.0-or-later AND LGPL-3.0-or-later) AND (LGPL-3.0-or-later AND LGPL-2.0-or-later) AND ((GPL-2.0-or-later OR LGPL-2.0-or-later) AND LGPL-2.0-or-later) AND EPL-1.0 AND BSL-1.0 AND (LGPL-2.1-or-later AND GPL-2.0-or-later AND Apache-2.0) AND (Apache-2.0 AND LLVM-exception) AND BSD-2-Clause AND GD AND LGPL-2.1-only AND (IJG AND BSD-3-Clause) AND 0BSD AND (LGPL-2.1-only AND GPL-1.0-or-later) AND (GPL-3.0-or-later AND GPL-1.0-or-later) AND zlib-acknowledgement AND PostgreSQL AND ISC AND ((EPL-2.0 OR GPL-2.0-or-later OR LGPL-2.1-or-later) AND LGPL-2.0-or-later) AND (GPL-2.0-or-later AND (GPL-2.0-or-later OR LGPL-2.0-or-later)) AND blessing AND HPND AND Zlib AND PSF-2.0 AND (MPL-2.0 AND Apache-2.0) AND (LGPL-3.0-only AND LGPL-2.0-or-later) AND (X11 AND BSD-3-Clause) AND OLDAP-2.8 AND ((EPL-2.0 OR GPL-2.0-or-later OR LGPL-2.1-or-later) AND GPL-2.0-or-later AND GPL-1.0-or-later) AND ((MIT OR Apache-2.0 OR EPL-2.0 OR LGPL-3.0-or-later OR GPL-3.0-or-later) AND LGPL-2.0-or-later) AND Python-2.0 AND Linux-OpenIB AND (LGPL-2.1-or-later AND BSD-3-Clause AND GPL-2.0-or-later AND Apache-2.0) AND TCL AND MPL-2.0 AND (LGPL-3.0-or-later AND CC-BY-SA-3.0 AND LGPL-2.0-or-later) AND (CC-PDDC AND BSD-3-Clause AND BSD-2-Clause AND ZPL-2.1) AND (MIT AND PSF-2.0) AND Unlicense AND OFL-1.1 AND Ubuntu-font-1.0 AND (LGPL-2.0-or-later AND GPL-2.0-or-later AND GPL-1.0-or-later) AND (NCSA AND BSD-3-Clause) AND APSL-2.0 AND (GPL-3.0-or-later AND GCC-exception-3.1 AND GPL-1.0-or-later) AND (Zlib AND GPL-3.0-only AND GCC-exception-3.1 AND GPL-1.0-or-later) AND NCSA AND (MIT AND BSD-3-Clause-Clear) AND LicenseRef-scancode-unknown-license-reference AND MIT AND MIT AND Apache-2.0 AND MIT AND BSD-3-Clause AND MIT AND EPL-1.0 AND MIT-0 AND PSF-2.0 AND Qhull AND Zlib",
-            "licenseId": "LicenseRef-fixed-0x556fa2dc341b1c89"
+            "licenseId": "LicenseRef-fixed-0x2ab24e774fa1318"
         },
         {
             "extractedText": "(Apache-2.0 AND BSD-2-Clause) AND (LicenseRef-scancode-unknown-license-reference AND Apache-2.0 AND BSD-3-Clause) AND (Apache-2.0 AND BSD-3-Clause) AND LicenseRef-scancode-unknown-license-reference AND (Apache-2.0 AND LicenseRef-scancode-unknown-license-reference) AND (Apache-2.0 AND LicenseRef-scancode-unknown-license-reference AND (Apache-2.0 OR MIT) AND (MIT OR GPL-1.0-or-later) AND GPL-3.0-only AND Classpath-exception-2.0) AND MIT AND (LicenseRef-scancode-unknown-license-reference AND Apache-2.0) AND LicenseRef-scancode-unknown-license-reference AND (MIT AND Apache-2.0 AND BSD-3-Clause AND GPL-3.0-only AND (Apache-2.0 OR MIT) AND LicenseRef-scancode-unknown-license-reference) AND (GPL-3.0-only AND GPL-3.0-or-later AND BSD-3-Clause) AND (BSD-3-Clause AND MPL-2.0) AND BSD-3-Clause AND MPL-2.0 AND (BSD-3-Clause OR Apache-2.0) AND (BSD-2-Clause OR Apache-2.0) AND (MIT AND BSD-3-Clause) AND GPL-3.0-only AND Apache-2.0 AND Apache-2.0 AND BSD-2-Clause AND Apache-2.0 AND BSD-3-Clause AND Apache-2.0 AND LicenseRef-scancode-unknown-license-reference AND BSD-2-Clause AND BSD-3-Clause AND Apache-2.0 AND BSD-3-Clause AND LicenseRef-scancode-unknown-license-reference AND BSD-3-Clause OR Apache-2.0 AND GPL-3.0-or-later AND MIT AND LGPL-3.0 AND LGPL-3.0-only AND LGPL-3.0-only AND LGPL-3.0-or-later AND LicenseRef-scancode-unknown AND LicenseRef-scancode-unknown-license-reference AND LicenseRef-scancode-unknown-license-reference AND LicenseRef-scancode-unknown-license-reference AND (MIT OR Apache-2.0) AND MIT AND ((MIT OR Apache-2.0) AND MIT) AND LicenseRef-scancode-unknown-license-reference AND MIT AND LicenseRef-scancode-unknown-license-reference AND MIT AND (MIT AND LicenseRef-scancode-unknown-license-reference) AND LicenseRef-scancode-unknown-spdx AND MIT AND MIT AND AGPL-3.0-or-later AND LicenseRef-scancode-unknown-license-reference AND (AGPL-3.0-or-later AND LicenseRef-scancode-unknown-license-reference) AND MIT AND LicenseRef-scancode-proprietary-license AND MIT AND LicenseRef-scancode-unknown-license-reference AND MIT AND Python-2.0 AND MPL-2.0 AND Python-2.0",
-            "licenseId": "LicenseRef-fixed-0x30ea3d5915a8f5de"
+            "licenseId": "LicenseRef-fixed-0x32c0f4e610816188"
         },
         {
             "extractedText": "This license represents a situation where a license for a component could not be found or concluded",
             "licenseId": "LicenseRef-NOASSERTION"
+        },
+        {
+            "extractedText": "",
+            "licenseId": "LicenseRef-scancode-unknown-license-reference"
+        },
+        {
+            "extractedText": "",
+            "licenseId": "LicenseRef-scancode-generic-cla"
+        },
+        {
+            "extractedText": "UNICODE, INC. LICENSE AGREEMENT - DATA FILES AND SOFTWARE\n\nUnicode Data Files include all data files under the directories\nhttp://www.unicode.org/Public/, http://www.unicode.org/reports/, and\nhttp://www.unicode.org/cldr/data/ . Unicode Software includes any source\ncode published in the Unicode Standard or under the directories\nhttp://www.unicode.org/Public/, http://www.unicode.org/reports/, and\nhttp://www.unicode.org/cldr/data/.\n\nNOTICE TO USER: Carefully read the following legal agreement. BY\nDOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING UNICODE INC.'S DATA\nFILES (\"DATA FILES\"), AND/OR SOFTWARE (\"SOFTWARE\"), YOU UNEQUIVOCALLY\nACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE TERMS AND CONDITIONS OF THIS\nAGREEMENT. IF YOU DO NOT AGREE, DO NOT DOWNLOAD, INSTALL, COPY, DISTRIBUTE\nOR USE THE DATA FILES OR SOFTWARE.\n\nCOPYRIGHT AND PERMISSION NOTICE\n\nCopyright \u00a9  Unicode, Inc. All rights reserved. Distributed under\nthe Terms of Use in http://www.unicode.org/copyright.html.\n\nPermission is hereby granted, free of charge, to any person obtaining a\ncopy of the Unicode data files and any associated documentation (the\n\"Data Files\") or Unicode software and any associated documentation (the\n\"Software\") to deal in the Data Files or Software without restriction,\nincluding without limitation the rights to use, copy, modify, merge,\npublish, distribute, and/or sell copies of the Data Files or Software,\nand to permit persons to whom the Data Files or Software are furnished\nto do so, provided that\n\n(a) the above copyright notice(s) and this permission notice appear with\nall copies of the Data Files or Software,\n\n(b) both the above copyright notice(s) and this permission notice appear\nin associated documentation, and\n\n(c) there is clear notice in each modified Data File or in the Software\nas well as in the documentation associated with the Data File(s) or\nSoftware that the data or software has been modified.\n\nTHE DATA FILES AND SOFTWARE ARE PROVIDED \"AS IS\", WITHOUT WARRANTY OF\nANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE\nWARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT OF THIRD PARTY RIGHTS. IN NO EVENT SHALL THE COPYRIGHT\nHOLDER OR HOLDERS INCLUDED IN THIS NOTICE BE LIABLE FOR ANY CLAIM, OR\nANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES, OR ANY DAMAGES WHATSOEVER\nRESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF\nCONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN\nCONNECTION WITH THE USE OR PERFORMANCE OF THE DATA FILES OR SOFTWARE.\n\nExcept as contained in this notice, the name of a copyright holder shall\nnot be used in advertising or otherwise to promote the sale, use or\nother dealings in these Data Files or Software without prior written\nauthorization of the copyright holder.\n\nUnicode and the Unicode logo are trademarks of Unicode, Inc., and may be\nregistered in some jurisdictions. All other trademarks and registered\ntrademarks mentioned herein are the property of their respective owners.",
+            "licenseId": "LicenseRef-scancode-unicode"
+        },
+        {
+            "extractedText": "Jython License\nhttp://www.jython.org/license.txt\n\n====================================\nThe Jython License\n====================================\n\nA. TERMS AND CONDITIONS FOR ACCESSING OR OTHERWISE USING JYTHON\n==================================================================\n\nPYTHON SOFTWARE FOUNDATION LICENSE VERSION 2\n----------------------------------------------------------------------\n\n1. This LICENSE AGREEMENT is between the Python Software Foundation\n(\"PSF\"), and the Individual or Organization (\"Licensee\") accessing and\notherwise using this software (\"Jython\") in source or binary form and\nits associated documentation.\n\n2. Subject to the terms and conditions of this License Agreement, PSF\nhereby grants Licensee a nonexclusive, royalty-free, world-wide\nlicense to reproduce, analyze, test, perform and/or display publicly,\nprepare derivative works, distribute, and otherwise use Jython alone\nor in any derivative version, provided, however, that PSF's License\nAgreement and PSF's notice of copyright, i.e., \"Copyright (c) 2007\nPython Software Foundation; All Rights Reserved\" are retained in\nJython alone or in any derivative version prepared by Licensee.\n\n3. In the event Licensee prepares a derivative work that is based on\nor incorporates Jython or any part thereof, and wants to make\nthe derivative work available to others as provided herein, then\nLicensee hereby agrees to include in any such work a brief summary of\nthe changes made to Jython.\n\n4. PSF is making Jython available to Licensee on an \"AS IS\"\nbasis.  PSF MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR\nIMPLIED.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, PSF MAKES NO AND\nDISCLAIMS ANY REPRESENTATION OR WARRANTY OF MERCHANTABILITY OR FITNESS\nFOR ANY PARTICULAR PURPOSE OR THAT THE USE OF JYTHON WILL NOT\nINFRINGE ANY THIRD PARTY RIGHTS.\n\n5. PSF SHALL NOT BE LIABLE TO LICENSEE OR ANY OTHER USERS OF JYTHON\nFOR ANY INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES OR LOSS AS\nA RESULT OF MODIFYING, DISTRIBUTING, OR OTHERWISE USING JYTHON,\nOR ANY DERIVATIVE THEREOF, EVEN IF ADVISED OF THE POSSIBILITY THEREOF.\n\n6. This License Agreement will automatically terminate upon a material\nbreach of its terms and conditions.\n\n7. Nothing in this License Agreement shall be deemed to create any\nrelationship of agency, partnership, or joint venture between PSF and\nLicensee.  This License Agreement does not grant permission to use PSF\ntrademarks or trade name in a trademark sense to endorse or promote\nproducts or services of Licensee, or any third party.\n\n8. By copying, installing or otherwise using Jython, Licensee\nagrees to be bound by the terms and conditions of this License\nAgreement.\n \nJython 2.0, 2.1 License\n--------------------------------------------\n\nCopyright (c) 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007 Jython Developers\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions\nare met:\n\n - Redistributions of source code must retain the above copyright\n   notice, this list of conditions and the following disclaimer.\n\n - Redistributions in binary form must reproduce the above copyright\n   notice, this list of conditions and the following disclaimer in\n   the documentation and/or other materials provided with the distribution.\n\n - Neither the name of the Jython Developers nor the names of\n   its contributors may be used to endorse or promote products\n   derived from this software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS\n\"AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT\nLIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR\nA PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE REGENTS OR\nCONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,\nEXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,\nPROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR\nPROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY\nOF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING\nNEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS\nSOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n\nJPython 1.1.x Software License.\n \n\n  1. This LICENSE AGREEMENT is between the Corporation for National Research\n     Initiatives, having an office at 1895 Preston White Drive, Reston, VA\n     20191 (\"CNRI\"), and the Individual or Organization (\"Licensee\")\n     accessing and using JPython version 1.1.x in source or binary form and\n     its associated documentation as provided herein (\"Software\").\n\n  2. Subject to the terms and conditions of this License Agreement, CNRI\n     hereby grants Licensee a non-exclusive, non-transferable, royalty-free,\n     world-wide license to reproduce, analyze, test, perform and/or display\n     publicly, prepare derivative works, distribute, and otherwise use the\n     Software alone or in any derivative version, provided, however, that\n     CNRI's License Agreement and CNRI's notice of copyright, i.e.,\n     \"Copyright \u00a91996-1999 Corporation for National Research Initiatives;\n     All Rights Reserved\" are both retained in the Software, alone or in any\n     derivative version prepared by Licensee.\n\n     Alternatively, in lieu of CNRI's License Agreement, Licensee may\n     substitute the following text (omitting the quotes), provided, however,\n     that such text is displayed prominently in the Software alone or in any\n     derivative version prepared by Licensee: \"JPython (Version 1.1.x) is\n     made available subject to the terms and conditions in CNRI's License\n     Agreement. This Agreement may be located on the Internet using the\n     following unique, persistent identifier (known as a handle):\n     1895.22/1006. The License may also be obtained from a proxy server on\n     the Web using the following URL: http://hdl.handle.net/1895.22/1006.\"\n\n  3. In the event Licensee prepares a derivative work that is based on or\n     incorporates the Software or any part thereof, and wants to make the\n     derivative work available to the public as provided herein, then\n     Licensee hereby agrees to indicate in any such work, in a prominently\n     visible way, the nature of the modifications made to CNRI's Software.\n\n  4. Licensee may not use CNRI trademarks or trade name, including JPython\n     or CNRI, in a trademark sense to endorse or promote products or\n     services of Licensee, or any third party. Licensee may use the mark\n     JPython in connection with Licensee's derivative versions that are\n     based on or incorporate the Software, but only in the form\n     \"JPython-based  ,\" or equivalent.\n\n  5. CNRI is making the Software available to Licensee on an \"AS IS\" basis.\n     CNRI MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR IMPLIED. BY WAY\n     OF EXAMPLE, BUT NOT LIMITATION, CNRI MAKES NO AND DISCLAIMS ANY\n     REPRESENTATION OR WARRANTY OF MERCHANTABILITY OR FITNESS FOR ANY\n     PARTICULAR PURPOSE OR THAT THE USE OF THE SOFTWARE WILL NOT INFRINGE\n     ANY THIRD PARTY RIGHTS.\n\n  6. CNRI SHALL NOT BE LIABLE TO LICENSEE OR OTHER USERS OF THE SOFTWARE FOR\n     ANY INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES OR LOSS AS A RESULT OF\n     USING, MODIFYING OR DISTRIBUTING THE SOFTWARE, OR ANY DERIVATIVE\n     THEREOF, EVEN IF ADVISED OF THE POSSIBILITY THEREOF. SOME STATES DO NOT\n     ALLOW THE LIMITATION OR EXCLUSION OF LIABILITY SO THE ABOVE DISCLAIMER\n     MAY NOT APPLY TO LICENSEE.\n\n  7. This License Agreement may be terminated by CNRI (i) immediately upon\n     written notice from CNRI of any material breach by the Licensee, if the\n     nature of the breach is such that it cannot be promptly remedied; or\n     (ii) sixty (60) days following notice from CNRI to Licensee of a\n     material remediable breach, if Licensee has not remedied such breach\n     within that sixty-day period.\n\n  8. This License Agreement shall be governed by and interpreted in all\n     respects by the law of the State of Virginia, excluding conflict of law\n     provisions. Nothing in this Agreement shall be deemed to create any\n     relationship of agency, partnership, or joint venture between CNRI and\n     Licensee.\n\n  9. By clicking on the \"ACCEPT\" button where indicated, or by installing,\n     copying or otherwise using the Software, Licensee agrees to be bound by\n     the terms and conditions of this License Agreement.\n\n                               [ACCEPT BUTTON]\n\nB. HISTORY OF THE SOFTWARE\n=======================================================\n\nJPython was created in late 1997 by Jim Hugunin. Jim was also the\nprimary developer while he was at CNRI. In February 1999 Barry Warsaw\ntook over as primary developer and released JPython version 1.1.\n\nIn October 2000 Barry helped move the software to SourceForge\nwhere it was renamed to Jython. Jython 2.0 and 2.1 were developed\nunder the Jython specific license below.\n\nFrom the 2.2 release on, Jython contributors have signed\nPython Software Foundation contributor agreements and releases are\ncovered under the Python Software Foundation license version 2.\n\nThe standard library is covered by the Python Software Foundation\nlicense as well. See the Lib/LICENSE file for details.\n\nThe zxJDBC package was written by Brian Zimmer and originally licensed\nunder the GNU Public License.  The package is now covered by the Jython\nSoftware License.\n\nThe command line interpreter is covered by the Apache Software\nLicense.  See the org/apache/LICENSE file for details.",
+            "licenseId": "LicenseRef-scancode-jython"
+        },
+        {
+            "extractedText": "",
+            "licenseId": "LicenseRef-scancode-unknown-spdx"
+        },
+        {
+            "extractedText": "",
+            "licenseId": "LicenseRef-scancode-warranty-disclaimer"
+        },
+        {
+            "extractedText": "",
+            "licenseId": "LicenseRef-scancode-public-domain"
+        },
+        {
+            "extractedText": "",
+            "licenseId": "LicenseRef-scancode-unknown"
+        },
+        {
+            "extractedText": "This component contains multiple third-party subcomponents licensed\nunder permissive licenses in the style of MIT, BSD, X11, and/or Apache.",
+            "licenseId": "LicenseRef-scancode-other-permissive"
+        },
+        {
+            "extractedText": "By obtaining, using, and/or copying this software and/or its associated documentation, you agree that you have read, understood, and will comply with the following terms and conditions:\n\nPermission to use, copy, modify, and distribute this software and its associated documentation for any purpose and without fee is hereby granted, provided that the above copyright notice appears in all copies, and that both that copyright notice and this permission notice appear in supporting documentation, and that the name of Secret Labs AB or the author not be used in advertising or publicity pertaining to distribution of the software without specific, written prior permission.\n\nSECRET LABS AB AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE, INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL SECRET LABS AB OR THE AUTHOR BE LIABLE FOR ANY SPECIAL, INDIRECT OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.",
+            "licenseId": "LicenseRef-scancode-secret-labs-2011"
+        },
+        {
+            "extractedText": "Redistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n  1. Redistributions of source code must retain the above copyright notice,\n     this list of conditions and the following disclaimer.\n\n  2. Redistributions in binary form must reproduce the above copyright\n     notice, this list of conditions and the following disclaimer in the\n     documentation and/or other materials provided with the distribution.\n\n  3. The name of the author may be used to endorse or promote products\n     derived from this software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR IMPLIED\nWARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF\nMERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO\nEVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,\nSPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,\nPROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS;\nOR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, \nWHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR\nOTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF\nADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+            "licenseId": "LicenseRef-scancode-bsd-endorsement-allowed"
+        },
+        {
+            "extractedText": "This component is normally licensed under a proprietary license agreement with \na supplier that has terms and conditions that restrict the use of the code, \nbut may not require payment to the supplier.",
+            "licenseId": "LicenseRef-scancode-proprietary-license"
+        },
+        {
+            "extractedText": "Permission to use, copy, modify, and distribute this software for\nany purpose without fee is hereby granted, provided that this en-\ntire notice is included in all copies of any software which is or\nincludes  a  copy  or  modification  of  this software and in all\ncopies of the supporting documentation for such software.        \n                                                                 \nThis  work was produced at the University of California, Lawrence\nLivermore National Laboratory under  contract  no.  W-7405-ENG-48\nbetween  the  U.S.  Department  of  Energy and The Regents of the\nUniversity of California for the operation of UC LLNL.           \n                                                                 \n                           DISCLAIMER                            \n                                                                 \nThis  software was prepared as an account of work sponsored by an\nagency of the United States Government. Neither the United States\nGovernment  nor the University of California nor any of their em-\nployees, makes any warranty, express or implied, or  assumes  any\nliability  or  responsibility  for the accuracy, completeness, or\nusefulness of any information,  apparatus,  product,  or  process\ndisclosed,   or  represents  that  its  use  would  not  infringe\nprivately-owned rights. Reference herein to any specific  commer-\ncial  products,  process,  or  service  by trade name, trademark,\nmanufacturer, or otherwise, does not  necessarily  constitute  or\nimply  its endorsement, recommendation, or favoring by the United\nStates Government or the University of California. The views  and\nopinions  of authors expressed herein do not necessarily state or\nreflect those of the United States Government or  the  University\nof  California,  and shall not be used for advertising or product\nendorsement purposes.",
+            "licenseId": "LicenseRef-scancode-llnl"
+        },
+        {
+            "extractedText": "\t\t\tBaKoMa Fonts Licence\n\t\t\t--------------------\n\n  This licence covers two font packs (known as BaKoMa Fonts Colelction,\n  which is available at `CTAN:fonts/cm/ps-type1/bakoma/'):\n\n    1) BaKoMa-CM (1.1/12-Nov-94)\n       Computer Modern Fonts in PostScript Type 1 and TrueType font formats.\n\n    2) BaKoMa-AMS (1.2/19-Jan-95)\n       AMS TeX fonts in PostScript Type 1 and TrueType font formats.\n   \n  Copyright (C) 1994, 1995, Basil K. Malyshev. All Rights Reserved.\n\n  Permission to copy and distribute these fonts for any purpose is \n  hereby granted without fee, provided that the above copyright notice, \n  author statement and this permission notice appear in all copies of \n  these fonts and related documentation.\n\n  Permission to modify and distribute modified fonts for any purpose is \n  hereby granted without fee, provided that the copyright notice, \n  author statement, this permission notice and location of original \n  fonts (http://www.ctan.org/tex-archive/fonts/cm/ps-type1/bakoma)\n  appear in all copies of modified fonts and related documentation.\n\n  Permission to use these fonts (embedding into PostScript, PDF, SVG\n  and printing by using any software) is hereby granted without fee. \n  It is not required to provide any notices about using these fonts.\n\n Basil K. Malyshev\n INSTITUTE FOR HIGH ENERGY PHYSICS\n IHEP, OMVT\n Moscow Region\n 142281 PROTVINO\n RUSSIA\n\n E-Mail:\tbakoma@mail.ru\n      or\tmalyshev@mail.ihep.ru",
+            "licenseId": "LicenseRef-scancode-bakoma-fonts-1995"
+        },
+        {
+            "extractedText": "Permission to copy, use, modify, sell and distribute this software is granted\nprovided this copyright notice appears in all copies. This software is provided \"as\nis\" without express or implied warranty, and with no claim as to its suitability for\nany purpose.",
+            "licenseId": "LicenseRef-scancode-boost-original"
+        },
+        {
+            "extractedText": "License agreement for matplotlib versions 1.3.0 and later\n=========================================================\n\n1. This LICENSE AGREEMENT is between the Matplotlib Development Team\n(\"MDT\"), and the Individual or Organization (\"Licensee\") accessing and\notherwise using matplotlib software in source or binary form and its\nassociated documentation.\n\n2. Subject to the terms and conditions of this License Agreement, MDT\nhereby grants Licensee a nonexclusive, royalty-free, world-wide license\nto reproduce, analyze, test, perform and/or display publicly, prepare\nderivative works, distribute, and otherwise use matplotlib\nalone or in any derivative version, provided, however, that MDT's\nLicense Agreement and MDT's notice of copyright, i.e., \"Copyright (c)\n2012- Matplotlib Development Team; All Rights Reserved\" are retained in\nmatplotlib  alone or in any derivative version prepared by\nLicensee.\n\n3. In the event Licensee prepares a derivative work that is based on or\nincorporates matplotlib or any part thereof, and wants to\nmake the derivative work available to others as provided herein, then\nLicensee hereby agrees to include in any such work a brief summary of\nthe changes made to matplotlib .\n\n4. MDT is making matplotlib available to Licensee on an \"AS\nIS\" basis.  MDT MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR\nIMPLIED.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, MDT MAKES NO AND\nDISCLAIMS ANY REPRESENTATION OR WARRANTY OF MERCHANTABILITY OR FITNESS\nFOR ANY PARTICULAR PURPOSE OR THAT THE USE OF MATPLOTLIB\nWILL NOT INFRINGE ANY THIRD PARTY RIGHTS.\n\n5. MDT SHALL NOT BE LIABLE TO LICENSEE OR ANY OTHER USERS OF MATPLOTLIB\n FOR ANY INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES OR\nLOSS AS A RESULT OF MODIFYING, DISTRIBUTING, OR OTHERWISE USING\nMATPLOTLIB , OR ANY DERIVATIVE THEREOF, EVEN IF ADVISED OF\nTHE POSSIBILITY THEREOF.\n\n6. This License Agreement will automatically terminate upon a material\nbreach of its terms and conditions.\n\n7. Nothing in this License Agreement shall be deemed to create any\nrelationship of agency, partnership, or joint venture between MDT and\nLicensee.  This License Agreement does not grant permission to use MDT\ntrademarks or trade name in a trademark sense to endorse or promote\nproducts or services of Licensee, or any third party.\n\n8. By copying, installing or otherwise using matplotlib ,\nLicensee agrees to be bound by the terms and conditions of this License\nAgreement.\n\nLicense agreement for matplotlib versions prior to 1.3.0\n========================================================\n\n1. This LICENSE AGREEMENT is between John D. Hunter (\"JDH\"), and the\nIndividual or Organization (\"Licensee\") accessing and otherwise using\nmatplotlib software in source or binary form and its associated\ndocumentation.\n\n2. Subject to the terms and conditions of this License Agreement, JDH\nhereby grants Licensee a nonexclusive, royalty-free, world-wide license\nto reproduce, analyze, test, perform and/or display publicly, prepare\nderivative works, distribute, and otherwise use matplotlib\nalone or in any derivative version, provided, however, that JDH's\nLicense Agreement and JDH's notice of copyright, i.e., \"Copyright (c)\n2002-2011 John D. Hunter; All Rights Reserved\" are retained in\nmatplotlib  alone or in any derivative version prepared by\nLicensee.\n\n3. In the event Licensee prepares a derivative work that is based on or\nincorporates matplotlib  or any part thereof, and wants to\nmake the derivative work available to others as provided herein, then\nLicensee hereby agrees to include in any such work a brief summary of\nthe changes made to matplotlib.\n\n4. JDH is making matplotlib  available to Licensee on an \"AS\nIS\" basis.  JDH MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR\nIMPLIED.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, JDH MAKES NO AND\nDISCLAIMS ANY REPRESENTATION OR WARRANTY OF MERCHANTABILITY OR FITNESS\nFOR ANY PARTICULAR PURPOSE OR THAT THE USE OF MATPLOTLIB\nWILL NOT INFRINGE ANY THIRD PARTY RIGHTS.\n\n5. JDH SHALL NOT BE LIABLE TO LICENSEE OR ANY OTHER USERS OF MATPLOTLIB\n FOR ANY INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES OR\nLOSS AS A RESULT OF MODIFYING, DISTRIBUTING, OR OTHERWISE USING\nMATPLOTLIB , OR ANY DERIVATIVE THEREOF, EVEN IF ADVISED OF\nTHE POSSIBILITY THEREOF.\n\n6. This License Agreement will automatically terminate upon a material\nbreach of its terms and conditions.\n\n7. Nothing in this License Agreement shall be deemed to create any\nrelationship of agency, partnership, or joint venture between JDH and\nLicensee.  This License Agreement does not grant permission to use JDH\ntrademarks or trade name in a trademark sense to endorse or promote\nproducts or services of Licensee, or any third party.\n\n8. By copying, installing or otherwise using matplotlib,\nLicensee agrees to be bound by the terms and conditions of this License\nAgreement.",
+            "licenseId": "LicenseRef-scancode-matplotlib-1.3.0"
+        },
+        {
+            "extractedText": "Copyright 1993-2012 NVIDIA Corporation.  All rights reserved.\n\nNOTICE TO USER:   \n\nThis source code is subject to NVIDIA ownership rights under U.S. and\ninternational Copyright laws.  Users and possessors of this source code\nare hereby granted a nonexclusive, royalty-free license to use this code\nin individual and commercial software.\n\nNVIDIA MAKES NO REPRESENTATION ABOUT THE SUITABILITY OF THIS SOURCE\nCODE FOR ANY PURPOSE.  IT IS PROVIDED \"AS IS\" WITHOUT EXPRESS OR\nIMPLIED WARRANTY OF ANY KIND.  NVIDIA DISCLAIMS ALL WARRANTIES WITH\nREGARD TO THIS SOURCE CODE, INCLUDING ALL IMPLIED WARRANTIES OF\nMERCHANTABILITY, NONINFRINGEMENT, AND FITNESS FOR A PARTICULAR PURPOSE.\nIN NO EVENT SHALL NVIDIA BE LIABLE FOR ANY SPECIAL, INDIRECT, INCIDENTAL,\nOR CONSEQUENTIAL DAMAGES, OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS\nOF USE, DATA OR PROFITS,  WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE\nOR OTHER TORTIOUS ACTION,  ARISING OUT OF OR IN CONNECTION WITH THE USE\nOR PERFORMANCE OF THIS SOURCE CODE. \n\nU.S. Government End Users.   This source code is a \"commercial item\" as\nthat term is defined at  48 C.F.R. 2.101 (OCT 1995), consisting  of\n\"commercial computer  software\"  and \"commercial computer software\ndocumentation\" as such terms are  used in 48 C.F.R. 12.212 (SEPT 1995)\nand is provided to the U.S. Government only as a commercial end item. \nConsistent with 48 C.F.R.12.212 and 48 C.F.R. 227.7202-1 through\n227.7202-4 (JUNE 1995), all U.S. Government End Users acquire the\nsource code with only those rights set forth herein.\n\nAny use of this source code in individual and commercial software must\ninclude, in the user documentation and internal comments to the code,\nthe above Disclaimer and U.S. Government End Users Notice.",
+            "licenseId": "LicenseRef-scancode-nvidia-gov"
+        },
+        {
+            "extractedText": "Permission to use, copy, modify, and distribute this software and its \ndocumentation for any purpose and without fee is hereby granted, \nprovided that the above copyright notice appear in all copies and that \nboth that copyright notice and this permission notice appear in \nsupporting documentation, and that the name of Stichting Mathematisch \nCentrum or CWI not be used in advertising or publicity pertaining to \ndistribution of the software without specific, written prior \npermission. \n\nSTICHTING MATHEMATISCH CENTRUM DISCLAIMS ALL WARRANTIES WITH REGARD TO \nTHIS SOFTWARE, INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND \nFITNESS, IN NO EVENT SHALL STICHTING MATHEMATISCH CENTRUM BE LIABLE \nFOR ANY SPECIAL, INDIRECT OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES \nWHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN \nACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT \nOF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.",
+            "licenseId": "LicenseRef-scancode-python-cwi"
+        },
+        {
+            "extractedText": "License text for LicenseRef-scancode-openssl-exception-lgpl3.0plus not found at https://aboutcode.org/",
+            "licenseId": "LicenseRef-scancode-openssl-exception-lgpl3.0plus"
+        },
+        {
+            "extractedText": "",
+            "licenseId": "LicenseRef-scancode-free-unknown"
         }
     ],
-    "name": "/tmp/tmppnkowbmr/code",
+    "name": "/tmp/tmpykttarws/code",
     "spdxVersion": "SPDX-2.3",
-    "documentNamespace": "http://trivy.dev/filesystem//tmp/tmppnkowbmr/code-ba337bc1-c62a-4f48-844d-83ed28b173ba",
+    "documentNamespace": "http://trivy.dev/filesystem//tmp/tmpykttarws/code-f99c454e-3d5f-445d-a2d3-f77384554d87",
     "packages": [
         {
             "SPDXID": "SPDXRef-Application-a0b2316e6ca7b324",
@@ -333,7 +413,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x5def455530eebfa0",
+            "licenseConcluded": "LicenseRef-fixed-0x31455e854ee436f9",
             "licenseDeclared": "NONE",
             "name": "altair",
             "primaryPackagePurpose": "LIBRARY",
@@ -353,7 +433,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x5def455530eebfa0",
+            "licenseConcluded": "LicenseRef-fixed-0x31455e854ee436f9",
             "licenseDeclared": "NONE",
             "name": "altair",
             "primaryPackagePurpose": "LIBRARY",
@@ -373,7 +453,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x5def455530eebfa0",
+            "licenseConcluded": "LicenseRef-fixed-0x31455e854ee436f9",
             "licenseDeclared": "NONE",
             "name": "altair",
             "primaryPackagePurpose": "LIBRARY",
@@ -1579,7 +1659,7 @@
             ],
             "filesAnalyzed": false,
             "homepage": "https://github.com/fitnr/convertdate",
-            "licenseConcluded": "LicenseRef-fixed-0x2fb3ea612155767",
+            "licenseConcluded": "LicenseRef-fixed-0x196bd55bfc2c0aac",
             "licenseDeclared": "NONE",
             "name": "convertdate",
             "primaryPackagePurpose": "LIBRARY",
@@ -2528,7 +2608,7 @@
             ],
             "filesAnalyzed": false,
             "homepage": "https://github.com/pallets-eco/flask-security",
-            "licenseConcluded": "LicenseRef-fixed-0xe0e80baf0978af5",
+            "licenseConcluded": "LicenseRef-fixed-0x116644f96e39b5cf",
             "licenseDeclared": "NONE",
             "name": "flask-security-too",
             "primaryPackagePurpose": "LIBRARY",
@@ -2549,7 +2629,7 @@
             ],
             "filesAnalyzed": false,
             "homepage": "https://github.com/pallets-eco/flask-security",
-            "licenseConcluded": "LicenseRef-fixed-0xe0e80baf0978af5",
+            "licenseConcluded": "LicenseRef-fixed-0x116644f96e39b5cf",
             "licenseDeclared": "NONE",
             "name": "flask-security-too",
             "primaryPackagePurpose": "LIBRARY",
@@ -2570,7 +2650,7 @@
             ],
             "filesAnalyzed": false,
             "homepage": "https://github.com/pallets-eco/flask-security",
-            "licenseConcluded": "LicenseRef-fixed-0xe0e80baf0978af5",
+            "licenseConcluded": "LicenseRef-fixed-0x116644f96e39b5cf",
             "licenseDeclared": "NONE",
             "name": "flask-security-too",
             "primaryPackagePurpose": "LIBRARY",
@@ -2678,6 +2758,7 @@
             "name": "flask-swagger-ui",
             "primaryPackagePurpose": "LIBRARY",
             "sourceInfo": "package found in: flexmeasures/uv.lock",
+            "supplier": "Organization: Svein Tore Koksrud Seljebotn",
             "versionInfo": "5.33.0"
         },
         {
@@ -2698,6 +2779,7 @@
             "name": "flask-swagger-ui",
             "primaryPackagePurpose": "LIBRARY",
             "sourceInfo": "package found in: flexmeasures-openadr3/uv.lock",
+            "supplier": "Organization: Svein Tore Koksrud Seljebotn",
             "versionInfo": "5.32.14"
         },
         {
@@ -3901,7 +3983,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x5def455530eebfa0",
+            "licenseConcluded": "LicenseRef-fixed-0x31455e854ee436f9",
             "licenseDeclared": "NONE",
             "name": "kiwisolver",
             "primaryPackagePurpose": "LIBRARY",
@@ -3921,7 +4003,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x5def455530eebfa0",
+            "licenseConcluded": "LicenseRef-fixed-0x31455e854ee436f9",
             "licenseDeclared": "NONE",
             "name": "kiwisolver",
             "primaryPackagePurpose": "LIBRARY",
@@ -3931,7 +4013,7 @@
         },
         {
             "SPDXID": "SPDXRef-Package-3a3a3e8ea363a337",
-            "description": "Fork of passlib, a comprehensive password hashing framework supporting over 30 schemes",
+            "description": "Alias for passlib",
             "downloadLocation": "NOASSERTION",
             "externalRefs": [
                 {
@@ -3947,12 +4029,12 @@
             "name": "libpass",
             "primaryPackagePurpose": "LIBRARY",
             "sourceInfo": "package found in: flexmeasures/uv.lock",
-            "supplier": "Organization: Doctor",
+            "supplier": "Organization: Noel",
             "versionInfo": "1.9.3"
         },
         {
             "SPDXID": "SPDXRef-Package-99104e3f40d8811f",
-            "description": "Fork of passlib, a comprehensive password hashing framework supporting over 30 schemes",
+            "description": "Alias for passlib",
             "downloadLocation": "NOASSERTION",
             "externalRefs": [
                 {
@@ -3968,7 +4050,7 @@
             "name": "libpass",
             "primaryPackagePurpose": "LIBRARY",
             "sourceInfo": "package found in: flexmeasures-openadr3/uv.lock",
-            "supplier": "Organization: Doctor",
+            "supplier": "Organization: Noel",
             "versionInfo": "1.9.3"
         },
         {
@@ -3983,7 +4065,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x3f864c562ccc989",
+            "licenseConcluded": "LicenseRef-fixed-0x60f1083f69ad3a42",
             "licenseDeclared": "MIT AND Python-2.0",
             "name": "lightgbm",
             "primaryPackagePurpose": "LIBRARY",
@@ -4003,7 +4085,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x3f864c562ccc989",
+            "licenseConcluded": "LicenseRef-fixed-0x60f1083f69ad3a42",
             "licenseDeclared": "MIT AND Python-2.0",
             "name": "lightgbm",
             "primaryPackagePurpose": "LIBRARY",
@@ -4477,7 +4559,7 @@
             ],
             "filesAnalyzed": false,
             "homepage": "https://matplotlib.org",
-            "licenseConcluded": "LicenseRef-fixed-0x18ba87609c3ec1fa",
+            "licenseConcluded": "LicenseRef-fixed-0x23de4ea2497bda27",
             "licenseDeclared": "NONE",
             "name": "matplotlib",
             "primaryPackagePurpose": "LIBRARY",
@@ -4666,7 +4748,7 @@
             ],
             "filesAnalyzed": false,
             "homepage": "https://numba.pydata.org",
-            "licenseConcluded": "LicenseRef-fixed-0x69d82cf017f5013b",
+            "licenseConcluded": "LicenseRef-fixed-0x419a05b7227a4a8d",
             "licenseDeclared": "NONE",
             "name": "numba",
             "primaryPackagePurpose": "LIBRARY",
@@ -4725,7 +4807,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x20c1bfe609d1965d",
+            "licenseConcluded": "LicenseRef-fixed-0x3b2010a31d6c1c94",
             "licenseDeclared": "Apache-2.0 AND BSD-3-Clause AND MIT AND Zlib",
             "name": "numpy",
             "primaryPackagePurpose": "LIBRARY",
@@ -4745,7 +4827,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0xbe365cb4296ef4e",
+            "licenseConcluded": "LicenseRef-fixed-0xb69ebf5a1bd3e11",
             "licenseDeclared": "Apache-2.0 AND BSD-3-Clause AND MIT AND Zlib",
             "name": "numpy",
             "primaryPackagePurpose": "LIBRARY",
@@ -4765,7 +4847,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x234969ff8873403c",
+            "licenseConcluded": "LicenseRef-fixed-0x7195564887433cf8",
             "licenseDeclared": "BSD-3-Clause",
             "name": "numpy",
             "primaryPackagePurpose": "LIBRARY",
@@ -4785,7 +4867,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x20c1bfe609d1965d",
+            "licenseConcluded": "LicenseRef-fixed-0x3b2010a31d6c1c94",
             "licenseDeclared": "Apache-2.0 AND BSD-3-Clause AND MIT AND Zlib",
             "name": "numpy",
             "primaryPackagePurpose": "LIBRARY",
@@ -4805,7 +4887,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x234969ff8873403c",
+            "licenseConcluded": "LicenseRef-fixed-0x7195564887433cf8",
             "licenseDeclared": "BSD-3-Clause",
             "name": "numpy",
             "primaryPackagePurpose": "LIBRARY",
@@ -4825,7 +4907,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x20c1bfe609d1965d",
+            "licenseConcluded": "LicenseRef-fixed-0x3b2010a31d6c1c94",
             "licenseDeclared": "Apache-2.0 AND BSD-3-Clause AND MIT AND Zlib",
             "name": "numpy",
             "primaryPackagePurpose": "LIBRARY",
@@ -4845,7 +4927,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x234969ff8873403c",
+            "licenseConcluded": "LicenseRef-fixed-0x7195564887433cf8",
             "licenseDeclared": "BSD-3-Clause",
             "name": "numpy",
             "primaryPackagePurpose": "LIBRARY",
@@ -4865,7 +4947,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x6ede393e7d921920",
+            "licenseConcluded": "LicenseRef-fixed-0x149f0ca01682da86",
             "licenseDeclared": "BSD-3-Clause",
             "name": "numpy",
             "primaryPackagePurpose": "LIBRARY",
@@ -4967,7 +5049,7 @@
             ],
             "filesAnalyzed": false,
             "homepage": "http://www.openturns.org",
-            "licenseConcluded": "LicenseRef-fixed-0x1dddf23c9f670267",
+            "licenseConcluded": "LicenseRef-fixed-0x366b7abcfdda781f",
             "licenseDeclared": "NONE",
             "name": "openturns",
             "primaryPackagePurpose": "LIBRARY",
@@ -4987,7 +5069,7 @@
             ],
             "filesAnalyzed": false,
             "homepage": "http://www.openturns.org",
-            "licenseConcluded": "LicenseRef-fixed-0x1dddf23c9f670267",
+            "licenseConcluded": "LicenseRef-fixed-0x366b7abcfdda781f",
             "licenseDeclared": "NONE",
             "name": "openturns",
             "primaryPackagePurpose": "LIBRARY",
@@ -5068,7 +5150,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x607f92e0cec3878b",
+            "licenseConcluded": "LicenseRef-fixed-0x2313bbf8ca79dc39",
             "licenseDeclared": "Apache-2.0 AND BSD-2-Clause",
             "name": "packaging",
             "primaryPackagePurpose": "LIBRARY",
@@ -5108,7 +5190,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x607f92e0cec3878b",
+            "licenseConcluded": "LicenseRef-fixed-0x2313bbf8ca79dc39",
             "licenseDeclared": "Apache-2.0 AND BSD-2-Clause",
             "name": "packaging",
             "primaryPackagePurpose": "LIBRARY",
@@ -5128,7 +5210,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x4ba467e4f5bc22b6",
+            "licenseConcluded": "LicenseRef-fixed-0x46ca641eb1468d75",
             "licenseDeclared": "BSD-2-Clause AND BSD-3-Clause",
             "name": "pandas",
             "primaryPackagePurpose": "LIBRARY",
@@ -5148,7 +5230,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x7362244d6a640ce8",
+            "licenseConcluded": "LicenseRef-fixed-0x5ccc27a1a8a2bfa0",
             "licenseDeclared": "BSD-2-Clause AND BSD-3-Clause",
             "name": "pandas",
             "primaryPackagePurpose": "LIBRARY",
@@ -5168,7 +5250,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x4ba467e4f5bc22b6",
+            "licenseConcluded": "LicenseRef-fixed-0x46ca641eb1468d75",
             "licenseDeclared": "BSD-2-Clause AND BSD-3-Clause",
             "name": "pandas",
             "primaryPackagePurpose": "LIBRARY",
@@ -5188,7 +5270,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x4ba467e4f5bc22b6",
+            "licenseConcluded": "LicenseRef-fixed-0x46ca641eb1468d75",
             "licenseDeclared": "BSD-2-Clause AND BSD-3-Clause",
             "name": "pandas",
             "primaryPackagePurpose": "LIBRARY",
@@ -5208,7 +5290,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x4ba467e4f5bc22b6",
+            "licenseConcluded": "LicenseRef-fixed-0x46ca641eb1468d75",
             "licenseDeclared": "BSD-2-Clause AND BSD-3-Clause",
             "name": "pandas",
             "primaryPackagePurpose": "LIBRARY",
@@ -5228,7 +5310,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x7362244d6a640ce8",
+            "licenseConcluded": "LicenseRef-fixed-0x5ccc27a1a8a2bfa0",
             "licenseDeclared": "BSD-2-Clause AND BSD-3-Clause",
             "name": "pandas",
             "primaryPackagePurpose": "LIBRARY",
@@ -5249,7 +5331,7 @@
             ],
             "filesAnalyzed": false,
             "homepage": "https://github.com/pydata/patsy",
-            "licenseConcluded": "LicenseRef-fixed-0x8993041af48a5b4",
+            "licenseConcluded": "LicenseRef-fixed-0x2a3b3c39d0c3a912",
             "licenseDeclared": "NONE",
             "name": "patsy",
             "primaryPackagePurpose": "LIBRARY",
@@ -5270,7 +5352,7 @@
             ],
             "filesAnalyzed": false,
             "homepage": "https://github.com/pydata/patsy",
-            "licenseConcluded": "LicenseRef-fixed-0x8993041af48a5b4",
+            "licenseConcluded": "LicenseRef-fixed-0x2a3b3c39d0c3a912",
             "licenseDeclared": "NONE",
             "name": "patsy",
             "primaryPackagePurpose": "LIBRARY",
@@ -5415,7 +5497,7 @@
             ],
             "filesAnalyzed": false,
             "homepage": "https://github.com/hgrecco/pint",
-            "licenseConcluded": "LicenseRef-fixed-0x69d82cf017f5013b",
+            "licenseConcluded": "LicenseRef-fixed-0x419a05b7227a4a8d",
             "licenseDeclared": "NONE",
             "name": "pint",
             "primaryPackagePurpose": "LIBRARY",
@@ -5749,7 +5831,7 @@
             ],
             "filesAnalyzed": false,
             "homepage": "https://psycopg.org/",
-            "licenseConcluded": "LicenseRef-fixed-0x2452b30811f90d43",
+            "licenseConcluded": "LicenseRef-fixed-0x279261cd1d1dbcfc",
             "licenseDeclared": "NONE",
             "name": "psycopg2-binary",
             "primaryPackagePurpose": "LIBRARY",
@@ -6189,7 +6271,7 @@
             ],
             "filesAnalyzed": false,
             "homepage": "https://pygments.org",
-            "licenseConcluded": "LicenseRef-fixed-0xed5cbfdd564aa91",
+            "licenseConcluded": "LicenseRef-fixed-0x40769574f3f0e4ed",
             "licenseDeclared": "BSD-2-Clause",
             "name": "pygments",
             "primaryPackagePurpose": "LIBRARY",
@@ -6792,7 +6874,7 @@
             ],
             "filesAnalyzed": false,
             "homepage": "https://github.com/mhammond/pywin32",
-            "licenseConcluded": "LicenseRef-fixed-0x69c0a75e5fa06b51",
+            "licenseConcluded": "LicenseRef-fixed-0x2f99e143f89cba67",
             "licenseDeclared": "NONE",
             "name": "pywin32",
             "primaryPackagePurpose": "LIBRARY",
@@ -7354,7 +7436,7 @@
             ],
             "filesAnalyzed": false,
             "homepage": "https://github.com/Parallels/rq-dashboard",
-            "licenseConcluded": "LicenseRef-fixed-0x69d82cf017f5013b",
+            "licenseConcluded": "LicenseRef-fixed-0x419a05b7227a4a8d",
             "licenseDeclared": "NONE",
             "name": "rq-dashboard",
             "primaryPackagePurpose": "LIBRARY",
@@ -7375,7 +7457,7 @@
             ],
             "filesAnalyzed": false,
             "homepage": "https://github.com/Parallels/rq-dashboard",
-            "licenseConcluded": "LicenseRef-fixed-0x69d82cf017f5013b",
+            "licenseConcluded": "LicenseRef-fixed-0x419a05b7227a4a8d",
             "licenseDeclared": "NONE",
             "name": "rq-dashboard",
             "primaryPackagePurpose": "LIBRARY",
@@ -7537,7 +7619,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x49aa2e31e51ee60f",
+            "licenseConcluded": "LicenseRef-fixed-0x563c94c4804dcfda",
             "licenseDeclared": "BSD-3-Clause",
             "name": "scipy",
             "primaryPackagePurpose": "LIBRARY",
@@ -7557,7 +7639,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x4d64276b37f309a6",
+            "licenseConcluded": "LicenseRef-fixed-0x6e410e1335071c0a",
             "licenseDeclared": "BSD-3-Clause",
             "name": "scipy",
             "primaryPackagePurpose": "LIBRARY",
@@ -7577,7 +7659,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x556fa2dc341b1c89",
+            "licenseConcluded": "LicenseRef-fixed-0x2ab24e774fa1318",
             "licenseDeclared": "BSD-3-Clause",
             "name": "scipy",
             "primaryPackagePurpose": "LIBRARY",
@@ -7597,7 +7679,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x556fa2dc341b1c89",
+            "licenseConcluded": "LicenseRef-fixed-0x2ab24e774fa1318",
             "licenseDeclared": "BSD-3-Clause",
             "name": "scipy",
             "primaryPackagePurpose": "LIBRARY",
@@ -7679,7 +7761,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x30ea3d5915a8f5de",
+            "licenseConcluded": "LicenseRef-fixed-0x32c0f4e610816188",
             "licenseDeclared": "MIT",
             "name": "setuptools",
             "primaryPackagePurpose": "LIBRARY",
@@ -7699,7 +7781,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0x30ea3d5915a8f5de",
+            "licenseConcluded": "LicenseRef-fixed-0x32c0f4e610816188",
             "licenseDeclared": "MIT",
             "name": "setuptools",
             "primaryPackagePurpose": "LIBRARY",
@@ -7719,7 +7801,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0xe0e80baf0978af5",
+            "licenseConcluded": "LicenseRef-fixed-0x116644f96e39b5cf",
             "licenseDeclared": "NONE",
             "name": "shap",
             "primaryPackagePurpose": "LIBRARY",
@@ -7884,7 +7966,7 @@
             ],
             "filesAnalyzed": false,
             "homepage": "https://www.sktime.net",
-            "licenseConcluded": "LicenseRef-fixed-0x5def455530eebfa0",
+            "licenseConcluded": "LicenseRef-fixed-0x31455e854ee436f9",
             "licenseDeclared": "NONE",
             "name": "sktime",
             "primaryPackagePurpose": "LIBRARY",
@@ -8173,7 +8255,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0xe0e80baf0978af5",
+            "licenseConcluded": "LicenseRef-fixed-0x116644f96e39b5cf",
             "licenseDeclared": "NONE",
             "name": "timely-beliefs",
             "primaryPackagePurpose": "LIBRARY",
@@ -8193,7 +8275,7 @@
                 }
             ],
             "filesAnalyzed": false,
-            "licenseConcluded": "LicenseRef-fixed-0xe0e80baf0978af5",
+            "licenseConcluded": "LicenseRef-fixed-0x116644f96e39b5cf",
             "licenseDeclared": "NONE",
             "name": "timely-beliefs",
             "primaryPackagePurpose": "LIBRARY",
@@ -8652,7 +8734,7 @@
             ],
             "filesAnalyzed": false,
             "homepage": "https://github.com/olavolav/uniplot",
-            "licenseConcluded": "LicenseRef-fixed-0xe0e80baf0978af5",
+            "licenseConcluded": "LicenseRef-fixed-0x116644f96e39b5cf",
             "licenseDeclared": "NONE",
             "name": "uniplot",
             "primaryPackagePurpose": "LIBRARY",
@@ -8673,7 +8755,7 @@
             ],
             "filesAnalyzed": false,
             "homepage": "https://github.com/olavolav/uniplot",
-            "licenseConcluded": "LicenseRef-fixed-0xe0e80baf0978af5",
+            "licenseConcluded": "LicenseRef-fixed-0x116644f96e39b5cf",
             "licenseDeclared": "NONE",
             "name": "uniplot",
             "primaryPackagePurpose": "LIBRARY",
@@ -8795,8 +8877,8 @@
             ],
             "filesAnalyzed": false,
             "homepage": "https://github.com/jonmmease/vl-convert",
-            "licenseConcluded": "BSD-3-Clause",
-            "licenseDeclared": "NONE",
+            "licenseConcluded": "BSD-3-Clause AND OFL-1.1 AND Unicode-3.0",
+            "licenseDeclared": "BSD-3-Clause",
             "name": "vl-convert-python",
             "primaryPackagePurpose": "LIBRARY",
             "sourceInfo": "package found in: flexmeasures-openadr3/uv.lock",
@@ -8816,8 +8898,8 @@
             ],
             "filesAnalyzed": false,
             "homepage": "https://github.com/jonmmease/vl-convert",
-            "licenseConcluded": "BSD-3-Clause",
-            "licenseDeclared": "NONE",
+            "licenseConcluded": "BSD-3-Clause AND OFL-1.1 AND Unicode-3.0",
+            "licenseDeclared": "BSD-3-Clause",
             "name": "vl-convert-python",
             "primaryPackagePurpose": "LIBRARY",
             "sourceInfo": "package found in: flexmeasures/uv.lock",
@@ -9253,7 +9335,7 @@
             "versionInfo": "4.1.0"
         },
         {
-            "SPDXID": "SPDXRef-Filesystem-1f6fa2caa40cf397",
+            "SPDXID": "SPDXRef-Filesystem-bb73baad3b42b446",
             "downloadLocation": "NOASSERTION",
             "filesAnalyzed": false,
             "licenseConcluded": "Apache-2.0 AND MIT AND (CC-BY-3.0 AND MIT AND OFL-1.1)",
@@ -14037,46 +14119,46 @@
         },
         {
             "spdxElementId": "SPDXRef-DOCUMENT",
-            "relatedSpdxElement": "SPDXRef-Filesystem-1f6fa2caa40cf397",
+            "relatedSpdxElement": "SPDXRef-Filesystem-bb73baad3b42b446",
             "relationshipType": "DESCRIBES"
         },
         {
-            "spdxElementId": "SPDXRef-Filesystem-1f6fa2caa40cf397",
+            "spdxElementId": "SPDXRef-Filesystem-bb73baad3b42b446",
             "relatedSpdxElement": "SPDXRef-lfenergy-flexmeasures-flexmeasures",
             "relationshipType": "CONTAINS"
         },
         {
-            "spdxElementId": "SPDXRef-Filesystem-1f6fa2caa40cf397",
+            "spdxElementId": "SPDXRef-Filesystem-bb73baad3b42b446",
             "relatedSpdxElement": "SPDXRef-lfenergy-flexmeasures-flexmeasures-client",
             "relationshipType": "CONTAINS"
         },
         {
-            "spdxElementId": "SPDXRef-Filesystem-1f6fa2caa40cf397",
+            "spdxElementId": "SPDXRef-Filesystem-bb73baad3b42b446",
             "relatedSpdxElement": "SPDXRef-lfenergy-flexmeasures-flexmeasures-ha-integration",
             "relationshipType": "CONTAINS"
         },
         {
-            "spdxElementId": "SPDXRef-Filesystem-1f6fa2caa40cf397",
+            "spdxElementId": "SPDXRef-Filesystem-bb73baad3b42b446",
             "relatedSpdxElement": "SPDXRef-lfenergy-flexmeasures-flexmeasures-mcp",
             "relationshipType": "CONTAINS"
         },
         {
-            "spdxElementId": "SPDXRef-Filesystem-1f6fa2caa40cf397",
+            "spdxElementId": "SPDXRef-Filesystem-bb73baad3b42b446",
             "relatedSpdxElement": "SPDXRef-lfenergy-flexmeasures-flexmeasures-openadr3",
             "relationshipType": "CONTAINS"
         },
         {
-            "spdxElementId": "SPDXRef-Filesystem-1f6fa2caa40cf397",
+            "spdxElementId": "SPDXRef-Filesystem-bb73baad3b42b446",
             "relatedSpdxElement": "SPDXRef-lfenergy-flexmeasures-flexmeasures-plugin-template",
             "relationshipType": "CONTAINS"
         },
         {
-            "spdxElementId": "SPDXRef-Filesystem-1f6fa2caa40cf397",
+            "spdxElementId": "SPDXRef-Filesystem-bb73baad3b42b446",
             "relatedSpdxElement": "SPDXRef-lfenergy-flexmeasures-flexmeasures-s2",
             "relationshipType": "CONTAINS"
         },
         {
-            "spdxElementId": "SPDXRef-Filesystem-1f6fa2caa40cf397",
+            "spdxElementId": "SPDXRef-Filesystem-bb73baad3b42b446",
             "relatedSpdxElement": "SPDXRef-lfenergy-flexmeasures-flexmeasures-weather",
             "relationshipType": "CONTAINS"
         }
